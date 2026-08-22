@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bedugul Highlands — A Guest's Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  :root{
+    --pine:#1f3b33;
+    --pine-deep:#152922;
+    --mist:#7fa8ac;
+    --fog:#f2ede1;
+    --paper:#faf7f0;
+    --gold:#c8922b;
+    --clay:#a9542f;
+    --ink:#22261f;
+    --line:#d9d2bf;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Work Sans',sans-serif;
+    font-size:16px;
+    line-height:1.6;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    color:var(--pine-deep);
+    letter-spacing:-0.01em;
+  }
+  a{color:var(--clay);}
+  .wrap{max-width:960px;margin:0 auto;padding:0 28px;}
+
+  /* HERO */
+  .hero{
+    position:relative;
+    min-height:60vh;
+    display:flex;
+    align-items:flex-end;
+    background:
+      linear-gradient(180deg, rgba(21,41,34,0.15) 0%, rgba(21,41,34,0.55) 55%, rgba(21,41,34,0.92) 100%),
+      url('https://commons.wikimedia.org/wiki/Special:FilePath/007%20Iconic%20View%20of%20Temple%2C%20Pura%20Ulun%20Danu%20Beratan%2C%20Bali%2C%20photograph%20by%20Anandajoti%20Bhikkhu.jpg') center 30%/cover no-repeat;
+    color:var(--fog);
+  }
+  .hero-inner{padding:56px 28px 40px;max-width:960px;margin:0 auto;width:100%;}
+  .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:0.22em;
+    font-size:12px;
+    color:var(--fog);
+    opacity:0.85;
+    margin-bottom:14px;
+    font-weight:600;
+  }
+  .hero h1{
+    color:#fff;
+    font-size:clamp(38px,7vw,62px);
+    line-height:1.02;
+    margin:0 0 14px;
+  }
+  .hero p{
+    font-size:18px;
+    max-width:540px;
+    color:#eee6d3;
+    margin:0;
+  }
+
+  /* WELCOME */
+  .welcome{
+    background:var(--pine);
+    color:var(--fog);
+    padding:42px 0;
+  }
+  .welcome .wrap{display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start;}
+  .welcome-text{flex:1 1 420px;}
+  .welcome-text h2{color:#fff;font-size:24px;margin-top:0;}
+  .welcome-text p{color:#d8e3d9;font-size:15px;}
+  .villa-card{
+    flex:0 0 260px;
+    background:rgba(255,255,255,0.06);
+    border:1px solid rgba(255,255,255,0.18);
+    border-radius:4px;
+    padding:22px 22px 24px;
+  }
+  .villa-card .label{
+    text-transform:uppercase;font-size:11px;letter-spacing:0.16em;color:var(--gold);font-weight:600;margin-bottom:8px;
+  }
+  .villa-card h3{color:#fff;margin:0 0 6px;font-size:20px;}
+  .villa-card p{margin:0 0 16px;color:#c9d4ca;font-size:13.5px;}
+  .btn{
+    display:inline-block;
+    background:var(--gold);
+    color:var(--pine-deep);
+    text-decoration:none;
+    font-weight:600;
+    font-size:13px;
+    padding:10px 16px;
+    border-radius:2px;
+    letter-spacing:0.02em;
+  }
+  .btn:hover{background:#dba43c;}
+
+  /* SECTION HEADERS */
+  .section{padding:60px 0 20px;}
+  .section-head{
+    display:flex;
+    align-items:baseline;
+    gap:16px;
+    border-bottom:1px solid var(--line);
+    padding-bottom:16px;
+    margin-bottom:10px;
+  }
+  .section-head .num{
+    font-family:'Fraunces',serif;
+    font-size:14px;
+    color:var(--mist);
+    letter-spacing:0.1em;
+  }
+  .section-head h2{font-size:30px;margin:0;}
+  .section-lede{color:#5b5a4c;font-size:15px;max-width:660px;margin:0 0 34px;}
+
+  /* GRID CARDS */
+  .grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:20px;
+  }
+  .card{
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:4px;
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+  }
+  .card .photo{
+    height:140px;
+    width:100%;
+    object-fit:cover;
+    display:block;
+    background:var(--fog);
+  }
+  .card .photo-icon{
+    height:140px;
+    width:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:linear-gradient(135deg,var(--pine) 0%,#2c4d43 100%);
+  }
+  .card .photo-icon svg{width:38px;height:38px;stroke:var(--gold);}
+  .card-body{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column;}
+  .card-title-row{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;}
+  .card h3{font-size:17.5px;margin:0;line-height:1.2;}
+  .rating{
+    flex:none;
+    font-size:12px;
+    font-weight:600;
+    color:var(--pine-deep);
+    background:var(--fog);
+    border-radius:20px;
+    padding:2px 8px;
+    white-space:nowrap;
+  }
+  .tags{margin:7px 0 0;display:flex;flex-wrap:wrap;gap:6px;}
+  .tag-pill{
+    font-size:10.5px;
+    text-transform:uppercase;
+    letter-spacing:0.05em;
+    font-weight:600;
+    color:var(--clay);
+    background:#f6ece3;
+    padding:3px 8px;
+    border-radius:20px;
+  }
+  .card p.desc{
+    font-size:13.5px;
+    color:#4a4a3d;
+    margin:11px 0 12px;
+    flex:1;
+  }
+  .card-meta{
+    font-size:12px;
+    color:#7a7a6c;
+    margin-bottom:12px;
+  }
+  .card-meta span{margin-right:12px;}
+  .card-body .btn2{
+    align-self:flex-start;
+    font-size:12.5px;
+    font-weight:600;
+    text-decoration:none;
+    color:var(--clay);
+    border:1px solid var(--clay);
+    padding:7px 12px;
+    border-radius:2px;
+  }
+  .card-body .btn2::after{content:" ↗";}
+  .card-body .btn2:hover{background:var(--clay);color:#fff;}
+
+  @media (max-width:680px){
+    .grid{grid-template-columns:1fr;}
+  }
+
+  /* PRACTICAL TIPS */
+  .tips{background:var(--fog);padding:52px 0 64px;margin-top:20px;}
+  .tips-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:28px;
+    margin-top:30px;
+  }
+  .tip h4{
+    font-family:'Fraunces',serif;
+    font-size:16px;
+    margin:0 0 8px;
+    color:var(--pine-deep);
+    display:flex;
+    align-items:center;
+    gap:8px;
+  }
+  .tip h4::before{content:"";width:6px;height:6px;background:var(--clay);border-radius:50%;display:inline-block;}
+  .tip p{font-size:13.5px;color:#54533f;margin:0;}
+
+  footer{
+    background:var(--pine-deep);
+    color:#a9b8ab;
+    padding:38px 0;
+    text-align:center;
+    font-size:13px;
+  }
+  footer .display{color:var(--fog);font-size:19px;margin-bottom:6px;}
+  footer a{color:var(--gold);}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">A Guest Guide · Rosemary Lodge, Bedugul, Bali</div>
+    <h1>Bedugul<br>Highlands</h1>
+    <p>Your curated list of activities, restaurants, and cafés around the villa — organized so it's easy to plan each day.</p>
+  </div>
+</header>
+
+<section class="welcome">
+  <div class="wrap">
+    <div class="welcome-text">
+      <h2>Welcome</h2>
+      <p>Everything below is within a short drive of the villa — lake temples, waterfalls, farms, and a good spread of places to eat, from lakeside cafés to a proper Russian kitchen. Tap any "View on map" button to open the exact pin in Google Maps.</p>
+    </div>
+    <div class="villa-card">
+      <div class="label">Your Stay</div>
+      <h3>Rosemary Lodge</h3>
+      <p>Pamper yourself with beautiful view of Lake Buyan from the time you open your eyes.</p>
+      <a class="btn" href="https://maps.app.goo.gl/VYxX6oPPbHaAfQ5K9" target="_blank" rel="noopener">Open in Maps</a> <br><br>
+    </div>
+  </div>
+</section>
+
+<main class="wrap">
+
+  <!-- ACTIVITIES -->
+  <section class="section" id="activities">
+    <div class="section-head">
+      <span class="num">01</span>
+      <h2>Activities</h2>
+    </div>
+    <p class="section-lede">Golf, gardens, waterfalls, and farms — the sights worth building a day around.</p>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="6" r="2"/><path d="M12 8v13M8 21h8" stroke-linecap="round"/><path d="M12 8c3 0 5 1 5 2.5S15 13 12 13" stroke-linecap="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Handara Golf &amp; Resort Bali</h3><span class="rating">★ 4.5</span></div>
+          <div class="tags"><span class="tag-pill">Tennis</span><span class="tag-pill">Golf</span><span class="tag-pill">Spa</span></div>
+          <p class="desc">A legendary highland golf resort near the famous Handara Gate. Play the championship course, try archery or tennis, or unwind at the spa in crisp mountain air.</p>
+          <div class="card-meta"><span>🕐 Open 24 hours</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/UA5LJQfzdkxv3Hto9" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Bali%20Botanic%20Garden%20entrance%20gate%20Indonesia.jpg" alt="Bali Botanical Garden entrance">
+        <div class="card-body">
+          <div class="card-title-row"><h3>Bali Botanical Garden</h3><span class="rating">★ 4.6</span></div>
+          <div class="tags"><span class="tag-pill">Walking</span><span class="tag-pill">Jogging</span><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">Indonesia's largest botanic garden — 157 hectares of orchids, cacti, and rainforest trail, with a treetop canopy walk and views back over Lake Beratan.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 4/5:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/nkcFLn1s4skvS1Hf7" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/007%20Iconic%20View%20of%20Temple%2C%20Pura%20Ulun%20Danu%20Beratan%2C%20Bali%2C%20photograph%20by%20Anandajoti%20Bhikkhu.jpg" alt="Pura Ulun Danu Beratan">
+        <div class="card-body">
+          <div class="card-title-row"><h3>Pura Ulun Danu Beratan</h3><span class="rating">★ 4.6</span></div>
+          <div class="tags"><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">Bali's most photographed water temple, its tiered shrines appearing to float on Lake Beratan. Go early for calm water and thinner crowds; sarongs provided at the entrance.</p>
+          <div class="card-meta"><span>🕕 6:00 AM – 7:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/wV1MBX6QmwwvtXwv5" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Lake%20Tamblingan.jpg" alt="Lake Tamblingan">
+        <div class="card-body">
+          <div class="card-title-row"><h3>Danau Tamblingan</h3><span class="rating">★ 4.7</span></div>
+          <div class="tags"><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">A pristine caldera lake, quieter and wilder than Beratan — ringed by rainforest and centuries-old temple remnants. Good for a canoe paddle or a peaceful lakeside walk.</p>
+          <a class="btn2" href="https://maps.app.goo.gl/barkbXgunzoHemid9" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 2c3 4 6 7 6 11a6 6 0 01-12 0c0-4 3-7 6-11z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Banyumala Waterfall</h3><span class="rating">★ 4.8</span></div>
+          <div class="tags"><span class="tag-pill">Trekking</span><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">A jungle twin-waterfall with a genuinely swimmable turquoise pool at the base. A short, steep staircase leads down — wear grippy shoes.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 6:00 PM</span><span>🎟️ ~IDR 50,000</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/4bCeb89RvHyVwH5R6" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="photo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Gitgit%20waterfall%20bali%20indonesia%202012%2012.jpg" alt="GitGit Waterfall">
+        <div class="card-body">
+          <div class="card-title-row"><h3>GitGit Waterfall</h3><span class="rating">★ 4.3</span></div>
+          <div class="tags"><span class="tag-pill">Trekking</span><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">A 35-metre falls reached via an easy paved path lined with small souvenir stalls. A guide isn't needed — the trail is simple to walk alone.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 5:00 PM</span><span>🎟️ ~IDR 20,000–45,000</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/ripf9pHtzFEgfhBK6" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 2c3 4 6 7 6 11a6 6 0 01-12 0c0-4 3-7 6-11z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Tirta Mampeh Waterfall</h3><span class="rating">★ 4.8</span></div>
+          <div class="tags"><span class="tag-pill">Trekking</span><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">A quieter, less-visited waterfall reached by a short uphill walk through rainforest — donation-based entry, and often no other visitors around.</p>
+          <a class="btn2" href="https://maps.app.goo.gl/S5jmaEARL9WHnAq69" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M6 21c0-3.5 2.7-6 6-6s6 2.5 6 6" stroke-linecap="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Bali Farm House</h3><span class="rating">★ 4.6</span></div>
+          <div class="tags"><span class="tag-pill">Family</span><span class="tag-pill">Kids</span><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">A Tuscan-style animal farm with alpacas, ponies, and even kangaroos, plus a big playground and mini-train. A hit with kids; the on-site restaurant runs a little pricey.</p>
+          <div class="card-meta"><span>🕘 9:00 AM – 5:00 PM</span><span>🎟️ ~IDR 175k adult / 100k child</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/FxMi1hJ399FMrK1z5" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M12 3c2 3 5 6 5 10a5 5 0 01-10 0c0-4 3-7 5-10z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Bali Strawberry Farm &amp; Resto</h3><span class="rating">★ 4.3</span></div>
+          <div class="tags"><span class="tag-pill">Family</span><span class="tag-pill">Kids</span><span class="tag-pill">Sightseeing</span></div>
+          <p class="desc">A roadside strawberry farm and restaurant with a giant strawberry photo spot and mountain views. Worth stopping for the strawberry pizza when it's in season.</p>
+          <div class="card-meta"><span>🕘 9:00 AM – 5/5:30 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/skLcqz9ESd18Eekz8" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- RESTAURANT / CAFE -->
+  <section class="section" id="eat">
+    <div class="section-head">
+      <span class="num">02</span>
+      <h2>Restaurant / Café</h2>
+    </div>
+    <p class="section-lede">Lakeside dining, roadside warungs, and a couple of genuine surprises — including a Russian kitchen.</p>
+
+    <div class="grid">
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 3v8a3 3 0 003 3v7M4 3v6M7 3v6M4 9h3M17 3c-2 0-3 2-3 5s1 3 3 3v10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Bedugul Asri</h3><span class="rating">★ 4.7</span></div>
+          <div class="tags"><span class="tag-pill">Indonesian</span><span class="tag-pill">Western</span></div>
+          <p class="desc">A garden restaurant inside the Bedugul Asri complex, with vegetables from its own organic garden. Generous portions — the oxtail soup is a highlight.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 9:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/WrPPHUVsFS5oMaUe6" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 3v8a3 3 0 003 3v7M4 3v6M7 3v6M4 9h3M17 3c-2 0-3 2-3 5s1 3 3 3v10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Rumah Gemuk</h3><span class="rating">★ 4.4</span></div>
+          <div class="tags"><span class="tag-pill">Asian</span><span class="tag-pill">Glasshouse</span></div>
+          <p class="desc">A glasshouse dining room filled with tropical plants — a striking photo spot as much as a restaurant. Comfort Asian food; heads up on a minimum spend per person.</p>
+          <div class="card-meta"><span>🕙 10:00 AM – 6:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/CKj2AQLpkjsBTQgC9" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 3v8a3 3 0 003 3v7M4 3v6M7 3v6M4 9h3M17 3c-2 0-3 2-3 5s1 3 3 3v10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>De Danau</h3><span class="rating">★ 4.3</span></div>
+          <div class="tags"><span class="tag-pill">Balinese</span><span class="tag-pill">Lake view</span></div>
+          <p class="desc">A long-running favourite right on Lake Beratan. Straightforward, efficient service and a wide Indonesian menu — ask for an upstairs table for the best view.</p>
+          <div class="card-meta"><span>🕙 10:00 AM – 6:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/3yv7QY9UPnpKqQUN7" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 9h13a3 3 0 010 6h-1M4 9v6a4 4 0 004 4h5a4 4 0 004-4v-1M4 9V6h13v3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>House of Tundra</h3><span class="rating">★ 4.7</span></div>
+          <div class="tags"><span class="tag-pill">Cafe</span><span class="tag-pill">Valley view</span></div>
+          <p class="desc">A multi-level cafe with sweeping valley views and a big top-floor balcony. Known for honey chicken popcorn, nasi goreng, and lemongrass pannacotta.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 8:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/m2xrz9aNCGfJraNi6" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 9h13a3 3 0 010 6h-1M4 9v6a4 4 0 004 4h5a4 4 0 004-4v-1M4 9V6h13v3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Stuja di Danau</h3><span class="rating">★ 4.8</span></div>
+          <div class="tags"><span class="tag-pill">Cafe</span><span class="tag-pill">Lake view</span></div>
+          <p class="desc">One of Bedugul's most popular lake-view cafes — expect a wait on weekends, though there's a cozy lounge with books and magazines while you wait. Good coffee.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 7:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/ESfzCKJHixJSaQ1a8" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 3v8a3 3 0 003 3v7M4 3v6M7 3v6M4 9h3M17 3c-2 0-3 2-3 5s1 3 3 3v10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Nasi Tempong Indra Bedugul</h3><span class="rating">★ 4.3</span></div>
+          <div class="tags"><span class="tag-pill">Indonesian</span><span class="tag-pill">Spicy</span></div>
+          <p class="desc">A no-frills local favourite for nasi tempong with fiery sambal. Big open-air seating and a huge parking lot — easy for a quick stop between sights.</p>
+          <div class="card-meta"><span>🕘 9:00 AM – 8:30 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/5QwPt9irP8Ry9VD57" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 9h13a3 3 0 010 6h-1M4 9v6a4 4 0 004 4h5a4 4 0 004-4v-1M4 9V6h13v3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Pepper Lane Café</h3><span class="rating">★ 5.0</span></div>
+          <div class="tags"><span class="tag-pill">Asian fusion</span><span class="tag-pill">Lake Buyan view</span></div>
+          <p class="desc">A newly opened, highly rated café overlooking Lake Buyan. Fresh ingredients and a real labour of love — the Hainan rice and pork belly are the standouts.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 8:30 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/UA16QG4J4wbo1hC46" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 3v8a3 3 0 003 3v7M4 3v6M7 3v6M4 9h3M17 3c-2 0-3 2-3 5s1 3 3 3v10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Warung Moglong</h3><span class="rating">★ 4.8</span></div>
+          <div class="tags"><span class="tag-pill">Balinese</span><span class="tag-pill">Local</span></div>
+          <p class="desc">A roadside warung using lake-fresh fish and home-grown vegetables. The satay and peanut sauce are consistently called out as some of the best in the area.</p>
+          <div class="card-meta"><span>🕙 10:00 AM – 10:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/uThXjLNWw96JLQ738" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 9h13a3 3 0 010 6h-1M4 9v6a4 4 0 004 4h5a4 4 0 004-4v-1M4 9V6h13v3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>BPP of Bali</h3><span class="rating">★ 4.9</span></div>
+          <div class="tags"><span class="tag-pill">Russian</span><span class="tag-pill">Eastern European</span></div>
+          <p class="desc">If you are in the mood for Russian flavor, you could give this a try. An unexpected find serving proper borscht, pelmeni, and piroshki — all homemade, including the bread. Warm, welcoming owner and very reasonable prices.</p>
+          <div class="card-meta"><span>🕘 9:00 AM – 9/10:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/ZxmdCQ5H7QeNJccs6" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="photo-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.5"><path d="M4 3v8a3 3 0 003 3v7M4 3v6M7 3v6M4 9h3M17 3c-2 0-3 2-3 5s1 3 3 3v10" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="card-body">
+          <div class="card-title-row"><h3>Rumah Makan Taman Sari</h3><span class="rating">★ 4.3</span></div>
+          <div class="tags"><span class="tag-pill">Indonesian</span><span class="tag-pill">Diner</span></div>
+          <p class="desc">A large roadside restaurant popular with tour groups en route to Bedugul. Good-value nasi and mie goreng, plenty of parking, and a pleasant mountain-air view.</p>
+          <div class="card-meta"><span>🕗 8:00 AM – 8:00 PM</span></div>
+          <a class="btn2" href="https://maps.app.goo.gl/QioioQNSKoTSByJf8" target="_blank" rel="noopener">View on map</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+<footer>
+  <div class="display">Selamat datang di Bedugul</div>
+  <div>Welcome to the highlands — enjoy your stay.</div>
+  <div style="margin-top:14px;"><a href="https://maps.app.goo.gl/VYxX6oPPbHaAfQ5K9" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> Rosemary Lodge, Bedugul, Bali</a><br>
+				<a href="https://wa.me/message/7ZJ57JBJCGZXL1" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +62 851-2195-9317</a><br>
+				<a href="https://www.instagram.com/rosemary.bedugul?igsi=cGwxOHE3M241anRk" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @rosemary.bedugul</a></div>
+</footer>
+
+</body>
+</html>
