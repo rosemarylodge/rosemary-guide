@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rosemary Lodge — A Guest's Guide</title>
+<title>Bedugul Highlands — A Guest's Guide</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -95,7 +95,8 @@
   .villa-card h3{color:#fff;margin:0 0 6px;font-size:20px;}
   .villa-card p{margin:0 0 16px;color:#c9d4ca;font-size:13.5px;}
   .btn{
-    display:inline-block;
+    display:block;
+    text-align:center;
     background:var(--gold);
     color:var(--pine-deep);
     text-decoration:none;
@@ -106,6 +107,24 @@
     letter-spacing:0.02em;
   }
   .btn:hover{background:#dba43c;}
+  .btn-wa{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:8px;
+    background:rgba(255,255,255,0.08);
+    border:1px solid rgba(255,255,255,0.28);
+    color:var(--fog);
+    text-decoration:none;
+    font-weight:600;
+    font-size:13px;
+    padding:9px 16px;
+    border-radius:2px;
+    letter-spacing:0.02em;
+    margin-top:10px;
+  }
+  .btn-wa:hover{background:rgba(255,255,255,0.14);}
+  .btn-wa svg{width:15px;height:15px;flex:0 0 auto;fill:#6fae82;}
 
   /* SECTION HEADERS */
   .section{padding:60px 0 20px;}
@@ -238,34 +257,140 @@
   }
   footer .display{color:var(--fog);font-size:19px;margin-bottom:6px;}
   footer a{color:var(--gold);}
+
+  /* NAV */
+  nav.sitenav{
+    position:sticky;
+    top:0;
+    z-index:20;
+    background:var(--pine-deep);
+    border-bottom:1px solid rgba(255,255,255,0.1);
+  }
+  nav.sitenav .wrap{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:14px 28px;
+    flex-wrap:wrap;
+    gap:10px;
+  }
+  nav.sitenav .brand{
+    font-family:'Fraunces',serif;
+    color:#fff;
+    font-size:16px;
+    font-weight:600;
+  }
+  nav.sitenav .links{display:flex;gap:22px;flex-wrap:wrap;}
+  nav.sitenav .links a{
+    color:#d8e3d9;
+    text-decoration:none;
+    font-size:13.5px;
+    font-weight:500;
+    letter-spacing:0.01em;
+  }
+  nav.sitenav .links a:hover{color:var(--gold);}
+
+  /* VILLA CARDS */
+  .villa-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:24px;
+  }
+  .villa-photo{
+    height:210px;
+    width:100%;
+    object-fit:cover;
+    display:block;
+  }
+  .villa-facts{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+    font-size:12.5px;
+    color:#6b6b5c;
+    margin:10px 0 12px;
+  }
+  .villa-facts span{white-space:nowrap;}
+  @media (max-width:680px){
+    .villa-grid{grid-template-columns:1fr;}
+  }
 </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="hero-inner">
-    <div class="eyebrow">A Guest Guide · Rosemary Lodge, Bedugul, Bali</div>
-    <h1>Bedugul<br>Highlands</h1>
-    <p>Your curated list of activities, restaurants, and cafés nearby. </p>
+    <div class="eyebrow">Rosemary Lodge · Sukasada, Bedugul, Bali</div>
+    <h1>Rosemary Lodge<br>at Bedugul Highlands</h1>
+    <p>Two lake-view homes at Rosemary Lodge, plus a curated guide to the temples, waterfalls, farms, and cafés around them — organized so it's easy to plan each day.</p>
   </div>
 </header>
+
+<nav class="sitenav">
+  <div class="wrap">
+    <div class="brand">Rosemary Lodge</div>
+    <div class="links">
+      <a href="#villas">Villas</a>
+      <a href="#activities">Activities</a>
+      <a href="#eat">Restaurant / Café</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
 
 <section class="welcome">
   <div class="wrap">
     <div class="welcome-text">
       <h2>Welcome</h2>
-      <p>Everything below is within a short drive of the villa — lake temples, waterfalls, farms, and a good spread of places to eat, from lakeside cafés to a proper Russian kitchen. Tap any "View on map" button to open the exact pin in Google Maps.</p>
+      <p>Pamper yourself with beautiful view of Lake Buyan from the time you open your eyes. We offer you with extraordinary service on top of the extraordinary landscape. </p>
+      <p>Book your stay now or contact us via Whatsapp for any inquiries. </p>
     </div>
     <div class="villa-card">
       <div class="label">Your Stay</div>
       <h3>Rosemary Lodge</h3>
-      <p>Pamper yourself with beautiful view of Lake Buyan from the time you open your eyes.</p>
-      <a class="btn" href="https://maps.app.goo.gl/VYxX6oPPbHaAfQ5K9" target="_blank" rel="noopener">Open in Maps</a> <br><br>
+      
+      <a class="btn" href="https://maps.app.goo.gl/VYxX6oPPbHaAfQ5K9" target="_blank" rel="noopener">Open in Maps</a>
+      <a class="btn-wa" href="https://wa.me/message/7ZJ57JBJCGZXL1" target="_blank" rel="noopener"><svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16.004 3C9.377 3 4.005 8.373 4.005 15c0 2.252.63 4.355 1.72 6.148L4 29l8.02-1.68A11.93 11.93 0 0 0 16.004 27C22.63 27 28 21.627 28 15S22.63 3 16.004 3Zm0 21.6a9.55 9.55 0 0 1-4.87-1.33l-.35-.207-4.76.998.99-4.65-.228-.36a9.55 9.55 0 0 1-1.47-5.05c0-5.3 4.32-9.6 9.69-9.6 5.37 0 9.69 4.3 9.69 9.6 0 5.3-4.32 9.6-9.69 9.6Zm5.31-7.19c-.29-.145-1.71-.84-1.97-.935-.265-.097-.458-.145-.65.145-.193.29-.75.934-.92 1.126-.17.193-.34.217-.63.072-.29-.145-1.223-.45-2.33-1.432-.86-.766-1.44-1.713-1.61-2.003-.17-.29-.018-.447.127-.59.13-.13.29-.34.435-.51.145-.17.193-.29.29-.483.097-.193.048-.362-.024-.507-.072-.145-.65-1.565-.89-2.144-.235-.564-.473-.488-.65-.497l-.553-.01c-.193 0-.507.072-.772.362-.265.29-1.012.988-1.012 2.41 0 1.42 1.036 2.793 1.18 2.986.145.193 2.04 3.112 4.942 4.365.69.298 1.228.476 1.648.609.692.22 1.323.19 1.822.115.556-.083 1.71-.698 1.95-1.372.242-.675.242-1.253.17-1.373-.073-.12-.266-.193-.556-.338Z"/></svg> Chat on WhatsApp</a>
     </div>
   </div>
 </section>
 
 <main class="wrap">
+
+  <!-- VILLAS -->
+  <section class="section" id="villas">
+    <div class="section-head">
+      <span class="num">00</span>
+      <h2>Book your Stay</h2>
+    </div>
+    <p class="section-lede">Two options available at Rosemary Lodge, ten minutes from Ulun Danu Beratan.</p>
+
+    <div class="villa-grid">
+
+      <div class="card">
+        <img class="villa-photo" src="https://a0.muscache.com/im/pictures/hosting/Hosting-733066249217976571/original/605c38b1-c062-4818-bf70-c26d0d4f9c3d.jpeg?im_w=720" alt="Unit Vintage">
+        <div class="card-body">
+          <div class="card-title-row"><h3>Unit Vintage</h3><span class="rating">★ 4.71</span></div>
+          <div class="tags"><span class="tag-pill">1 Bedroom</span><span class="tag-pill">Lake view</span></div>
+          <div class="villa-facts"><span>4 guests</span><span>2 beds (160×200cm)</span><span>2 baths</span></div>
+          <p class="desc">A cozy one-bedroom stay with a full kitchen, carport, Smart TV, and daily cleaning — 2 minutes to the main road, 12 to Ulun Danu Beratan Temple.</p>
+          <a class="btn2" href="https://www.airbnb.com/rooms/733066249217976571" target="_blank" rel="noopener">Book on Airbnb</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img class="villa-photo" src="https://a0.muscache.com/im/pictures/hosting/Hosting-733132752151398494/original/5257c7ac-1e93-406b-ac69-53de2a232b01.jpeg?im_w=720" alt="Unit Serene">
+        <div class="card-body">
+          <div class="card-title-row"><h3>Unit Serene</h3><span class="rating">★ 4.7</span></div>
+          <div class="tags"><span class="tag-pill">2 Bedrooms</span><span class="tag-pill">Lake view</span></div>
+          <div class="villa-facts"><span>4 guests</span><span>2 beds (180×200cm)</span><span>2 baths</span></div>
+          <p class="desc">Two queen bedrooms, a full kitchen, free on-site parking, and daily cleaning — ideal for a family or two couples travelling together.</p>
+          <a class="btn2" href="https://www.airbnb.com/rooms/733132752151398494" target="_blank" rel="noopener">Book on Airbnb</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
 
   <!-- ACTIVITIES -->
   <section class="section" id="activities">
@@ -273,7 +398,7 @@
       <span class="num">01</span>
       <h2>Activities</h2>
     </div>
-    <p class="section-lede">Golf, gardens, waterfalls, and farms — the sights worth building a day around.</p>
+    <p class="section-lede">Everything in the guide below is within a short drive of the villas — lake temples, waterfalls, farms, and a good spread of places to eat, from lakeside cafés to a proper Russian kitchen. <br> <br> Tap any "View on map" button to open the exact pin in Google Maps.</p>
 
     <div class="grid">
 
@@ -501,9 +626,13 @@
   </section>
 
 </main>
-<footer>
-  <div class="display">Selamat datang di Bedugul</div>
-  <div>Welcome to the highlands — enjoy your stay.</div>
+<footer id="contact">
+  <div class="display">Selamat datang di Rosemary Lodge</div>
+  <div>Welcome to Rosemary Lodge — enjoy your stay.</div>
+  <div style="margin-top:14px;">
+    <a href="https://www.airbnb.com/rooms/733066249217976571" target="_blank" rel="noopener"><i class="fa-brands fa-airbnb"></i> Book Unit Vintage</a><br>
+    <a href="https://www.airbnb.com/rooms/733132752151398494" target="_blank" rel="noopener"><i class="fa-brands fa-airbnb"></i> Book Unit Serene</a><br>
+  </div>
   <div style="margin-top:14px;"><a href="https://maps.app.goo.gl/VYxX6oPPbHaAfQ5K9" target="_blank" rel="noopener"><i class="fa-solid fa-map-location-dot"></i> Rosemary Lodge, Bedugul, Bali</a><br>
 				<a href="https://wa.me/message/7ZJ57JBJCGZXL1" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> +62 851-2195-9317</a><br>
 				<a href="https://www.instagram.com/rosemary.bedugul?igsi=cGwxOHE3M241anRk" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @rosemary.bedugul</a></div>
