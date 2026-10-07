@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rosemarylodge.github.io/rosemary-guide/sitemap.xml
